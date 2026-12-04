@@ -1,28 +1,28 @@
 class Gig < Formula
   desc "Agent CLI roster: which agent plays which role, and how to start it"
   homepage "https://github.com/sahil87/gig"
-  version "0.4.0"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/sahil87/gig/releases/download/v#{version}/gig-darwin-arm64.tar.gz"
-      sha256 "445b01156d530a002ad177129a11a4b8be31b215c0545da7271d41d1037e6048"
+      sha256 "3457943f38baa5ba5d0f05ab790c1aad489f629b8f671680365fc2f7c4c55a9b"
     end
     on_intel do
       url "https://github.com/sahil87/gig/releases/download/v#{version}/gig-darwin-amd64.tar.gz"
-      sha256 "21c7b895bdf822962227733c8270c05701644521affff0ef42fec768d355ae12"
+      sha256 "1eb35e3f1c0b4689109c2bc930d8be2bb7333b855fb88ecd8628119325d954f8"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/sahil87/gig/releases/download/v#{version}/gig-linux-arm64.tar.gz"
-      sha256 "a39a134865e894b451c691b5dc070084297116c6e30354dc2a8f7b90cb5809e0"
+      sha256 "22e840b58af646bfd9f8cd0d423ad01915b458df1b22eb5c31af7f72ee52b363"
     end
     on_intel do
       url "https://github.com/sahil87/gig/releases/download/v#{version}/gig-linux-amd64.tar.gz"
-      sha256 "294abbdb1349a101c54839b278d165faf077f30dd74b7c39b7664079bbfd76c3"
+      sha256 "f0e70fd8f66c21e808aa5e6dffe0a85490a530e5405dfbff4634e005c0629fc7"
     end
   end
 
