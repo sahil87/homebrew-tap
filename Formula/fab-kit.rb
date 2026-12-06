@@ -1,28 +1,28 @@
 class FabKit < Formula
   desc "Specification-driven development toolkit — fab router and fab-kit workspace lifecycle manager"
   homepage "https://github.com/sahil87/fab-kit"
-  version "2.33.4"
+  version "2.33.5"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/sahil87/fab-kit/releases/download/v#{version}/brew-darwin-arm64.tar.gz"
-      sha256 "07c9d2cdb925596c1f51668b4aba8bb38dd5fcd21687f47d9773c84bb5bc584a"
+      sha256 "e09c034bae7413530b3de32e42c196f85abb6a24acd4552842610f6c1d47c708"
     end
     on_intel do
       url "https://github.com/sahil87/fab-kit/releases/download/v#{version}/brew-darwin-amd64.tar.gz"
-      sha256 "1a13e222c81d600abde08858ff340d71cb1f7dd79453d75cd2092a1bfb4c2f3f"
+      sha256 "3fee0347b0900a33ffe83500c42737f52ab39326d1b8fb9afcec15ce2eb84540"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/sahil87/fab-kit/releases/download/v#{version}/brew-linux-arm64.tar.gz"
-      sha256 "41c2dd2fe4b0a9a1f60a7581caa455f85deec966faef0a4c301227b0636698e0"
+      sha256 "7d3098ca9fb85337e485dd319326ab8e7a092a73b4883340914c9372343bd28a"
     end
     on_intel do
       url "https://github.com/sahil87/fab-kit/releases/download/v#{version}/brew-linux-amd64.tar.gz"
-      sha256 "13f191caf30c2ad0dd0a7253e6edf8de7d2e42a10c615b2d91b2d5d5c3c04144"
+      sha256 "e19c308b86bf48246b1210ea3182c18d8a43e27fe8cae27dc6c0d04db849c102"
     end
   end
 
