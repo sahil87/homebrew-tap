@@ -1,7 +1,7 @@
 class Hexokit < Formula
   desc "Tmux session manager with web UI"
   homepage "https://github.com/sahil87/hexokit"
-  version "3.28.2"
+  version "3.28.3"
   license "MIT"
 
   # tmux is a hard runtime dependency — every rk feature drives a tmux
@@ -22,22 +22,22 @@ class Hexokit < Formula
   on_macos do
     on_arm do
       url "https://github.com/sahil87/hexokit/releases/download/v#{version}/rk-darwin-arm64.tar.gz"
-      sha256 "44e9a27c2ff534def07c01784ac2be4fe0859f86f77a935e1e3d1c83827702d4"
+      sha256 "782c325f6de73c034a99d8e91666c0e8af08c3bb9d51d03a7119a790d3018cc0"
     end
     on_intel do
       url "https://github.com/sahil87/hexokit/releases/download/v#{version}/rk-darwin-amd64.tar.gz"
-      sha256 "f49638d83ccdc9927ce6841415062da13d81806585dc0b9ba865f4b38753d7d6"
+      sha256 "d0a7705da71e68bd9eba0a223d3abf260c99e55437b7f3303ce18031f412b9a7"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/sahil87/hexokit/releases/download/v#{version}/rk-linux-arm64.tar.gz"
-      sha256 "19e96328352c9fac56896ccb82c8a93ca441a3e5a026ab82a81994c07f2dccec"
+      sha256 "f1fa961ad74b86675c13e4ef9cf7db8e3d3fcf85ddd1d81574f69615dbef0dfc"
     end
     on_intel do
       url "https://github.com/sahil87/hexokit/releases/download/v#{version}/rk-linux-amd64.tar.gz"
-      sha256 "d6271b8daa99b2e46517cb0fca869fade2e25e98d38af8be4887ebe9ae4ea417"
+      sha256 "e7eb51a53c279fce4faf1bd0bf029fa855a477c8787bcefa7b5ad1a0337439a3"
     end
   end
 
