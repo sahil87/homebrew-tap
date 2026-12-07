@@ -1,28 +1,28 @@
 class Hop < Formula
   desc "Locate, open, list, and operate on repos from hop.yaml"
   homepage "https://github.com/sahil87/hop"
-  version "0.2.7"
+  version "0.2.8"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/sahil87/hop/releases/download/v#{version}/hop-darwin-arm64.tar.gz"
-      sha256 "c7741ad30c1d0b0093339ac68ed5e1356e1e0de5cadd1a2e6f456400e9d0a007"
+      sha256 "164f4401255196e46f4a87b11d71d26736369cccdd2bde989949d062d47fda4c"
     end
     on_intel do
       url "https://github.com/sahil87/hop/releases/download/v#{version}/hop-darwin-amd64.tar.gz"
-      sha256 "371db65b6c3e38cb7e17a88771a23bd9538aac61acaac6beb4eafea0072e2581"
+      sha256 "d801576d7e4cfefecdc408dc588fb76cbb8421fd34ce60734a751bc3413760db"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/sahil87/hop/releases/download/v#{version}/hop-linux-arm64.tar.gz"
-      sha256 "4e27701cc608040ee2b96be48e252f345ea16a9253e0a19f0a16b1503b8c5384"
+      sha256 "e7e3bdbf4668433edfd817f2a205413b4158c3574d26e089b9360783c1573d82"
     end
     on_intel do
       url "https://github.com/sahil87/hop/releases/download/v#{version}/hop-linux-amd64.tar.gz"
-      sha256 "c60659091c6717b26f8ca17fdc7b9e6ce7a82eac5826d697abf11f747e10d752"
+      sha256 "ece021895041ff2e52c8dcda0435b0e3e70f57f557992e06fc87b0d0506d7643"
     end
   end
 
