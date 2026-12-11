@@ -1,28 +1,28 @@
 class Shll < Formula
   desc "Meta-CLI for the HexoKit toolkit — update, shell-init, and version across all shll tools"
   homepage "https://github.com/sahil87/shll"
-  version "0.3.7"
+  version "0.3.8"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/sahil87/shll/releases/download/v#{version}/shll-darwin-arm64.tar.gz"
-      sha256 "9e4c13fbbb4986e4ca6111a53673d9fda66e8cfab8b280f2c21017b5bd84c5a8"
+      sha256 "1150bece3498111ad9d8458e88a8544ef5b7278fe0fdfa9e03fc1d5c53710f51"
     end
     on_intel do
       url "https://github.com/sahil87/shll/releases/download/v#{version}/shll-darwin-amd64.tar.gz"
-      sha256 "ec94b94fa6072f4d81d3f5090e61e85ca0581d12db4ca01c9beabb07ba98667e"
+      sha256 "1c752e5bbc9a05a3906089da2cfd3922ec5fea1c1f7935d5bedeb3a66dd947ab"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/sahil87/shll/releases/download/v#{version}/shll-linux-arm64.tar.gz"
-      sha256 "df29163cf9eefdcdf773e08d3b7da3b865fa0a60b336295149a50db664670772"
+      sha256 "a2a7dca0909ef2834527d2f2becb618fff7c5a0536dc787619e77d4a9e747af2"
     end
     on_intel do
       url "https://github.com/sahil87/shll/releases/download/v#{version}/shll-linux-amd64.tar.gz"
-      sha256 "3d67177892487f270ccf025824c31a41c78392dc151c20229b192dea8c287443"
+      sha256 "bd6928d92ad457a4614c7969a47e32988987d959870c1fb2bfe6db0647e6a9a0"
     end
   end
 
