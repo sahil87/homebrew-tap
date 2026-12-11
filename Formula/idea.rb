@@ -1,28 +1,28 @@
 class Idea < Formula
   desc "Capture and manage ideas from the command line"
   homepage "https://github.com/sahil87/idea"
-  version "0.1.6"
+  version "0.1.7"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/sahil87/idea/releases/download/v#{version}/idea-darwin-arm64.tar.gz"
-      sha256 "203e2ff26cbbe033a7173b25dd78b02a2351ffb8d7bbd74a89982effce89fe08"
+      sha256 "1e4eaf44fb21b03525bd342801f44c54d784040f732b2df0db0ba3e1c069c06a"
     end
     on_intel do
       url "https://github.com/sahil87/idea/releases/download/v#{version}/idea-darwin-amd64.tar.gz"
-      sha256 "da096990d2a74e04f762829375f31c16fcf700ab5dfc50017fa298f50a8e0b3c"
+      sha256 "863cce38a7ec29670cdc8e56189c1e870d2eeb3ec90b4c531ba3633fe3e4f6c5"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/sahil87/idea/releases/download/v#{version}/idea-linux-arm64.tar.gz"
-      sha256 "c7a7ef63a9b0fd557dfe11904a3cdcc8eca7544f7b7aa52245a03d890f193947"
+      sha256 "ed10f4ed13302609b829b3dfe7b83c056dbad1905ecc02fcb02133a93c84863b"
     end
     on_intel do
       url "https://github.com/sahil87/idea/releases/download/v#{version}/idea-linux-amd64.tar.gz"
-      sha256 "f39805e32eb86f01974ac3ee152973466506ac70e48feb9ce28f6e30b780fec4"
+      sha256 "be4131a43f30eef865f691e71cb622d95290fad5924b0b9bb400f943e50821ac"
     end
   end
 
