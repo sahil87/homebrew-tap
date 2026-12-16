@@ -1,28 +1,28 @@
 class Tu < Formula
   desc "AI coding assistant cost tracking CLI"
   homepage "https://github.com/sahil87/tu"
-  version "0.12.10"
+  version "0.12.11"
   license "MIT"
 
   on_macos do
     on_arm do
       url "https://github.com/sahil87/tu/releases/download/v#{version}/tu-go-darwin-arm64.tar.gz"
-      sha256 "8ad283609fe4a63cb1fbeeef5b6789e47d0dc8b4918e40776076ba5826f94272"
+      sha256 "dcda4aeea6b5f6bcfdd6bb6c7adbe0fcecaae590f0e0dbe841c282b01eb3472b"
     end
     on_intel do
       url "https://github.com/sahil87/tu/releases/download/v#{version}/tu-go-darwin-amd64.tar.gz"
-      sha256 "e306b792b0628f69533037ac7c6442817d5748ffb6d2af1b5b2a3b0ec312673d"
+      sha256 "8597eb878fca83be9eb5eea55571cbce84b8d828c87551868db21153ccddbdb0"
     end
   end
 
   on_linux do
     on_arm do
       url "https://github.com/sahil87/tu/releases/download/v#{version}/tu-go-linux-arm64.tar.gz"
-      sha256 "f7a0a88f2803f3ed8f188d9e0cf36c9a9664bcf1b3b7692db6957baf74514b96"
+      sha256 "67b69079e208b10fd6688b50e73dd24339ede589ba75d6d52b81578e5f3c5c2b"
     end
     on_intel do
       url "https://github.com/sahil87/tu/releases/download/v#{version}/tu-go-linux-amd64.tar.gz"
-      sha256 "fca19847b777e140260b473c9e976afcecbb3d1bdc3d8b9e0a3fa971b9f8a43e"
+      sha256 "f7ce64a1f6f7344192a5d2ceafeb5fdca0e4c3a7ac4fab04b77bc4022c92be71"
     end
   end
 
