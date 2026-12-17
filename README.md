@@ -1,5 +1,8 @@
 # homebrew-tap
 
+> [!WARNING]
+> **Deprecated — Frozen Migration Bridge.** `sahil87/homebrew-tap` is frozen at `shll 0.3.12` / `hexokit 3.44.0` as a migration bridge for existing Homebrew installs and no longer receives new releases. All new installs and updates use `curl -fsSL https://shll.ai/install | sh`.
+
 > Part of [@sahil87's open source toolkit](https://hexokit.com) — see all projects there.
 
 A Homebrew tap for the CLIs I build and use daily.
